@@ -2,6 +2,8 @@
 
 一套面向金融业务实践的中文 AI 在线教材。采用 **Markdown + Docsify + GitHub Pages**：Markdown 像写普通文档，Docsify 把文档变成带目录和搜索的网站，GitHub Pages 负责在公开仓库中展示网站。
 
+在线阅读：[AI Learning Lab](https://xkx1485869757.github.io/ai-learning-lab/)｜[公开仓库](https://github.com/xkx1485869757/ai-learning-lab)
+
 ## 已完成范围
 
 - 12 周、84 天的逐日课程目录，按每天 90—120 分钟设计。
@@ -39,11 +41,11 @@ ai-learning-lab/
     └── 后续更新说明.md
 ```
 
-## 发布到 GitHub Pages
+## 网站发布与更新
 
-如果已拥有可写的公开仓库，把这个项目的文件放到仓库根目录，提交后进入仓库 **Settings → Pages**，选择 **Deploy from a branch**、默认分支和 `/docs` 文件夹。保存后等待 GitHub 显示网站地址，再实际访问首页、Day 1、Day 2 和手机页面。只有验证成功才能说“已上线”。
+网站已从公开仓库的 `main` 分支、`/docs` 文件夹发布。修改教材并提交到 `main` 后，GitHub Pages 会重新发布；再次访问网站，确认修改实际出现。
 
-如果暂时没有创建仓库或设置 Pages 的权限，本地项目仍可使用。公开仓库与网站公开给所有人，发布前请复查 `docs/公开内容边界.md`。
+仓库与网站对所有人公开。每次发布前请复查 `docs/公开内容边界.md`。
 
 ## 后续怎么更新
 

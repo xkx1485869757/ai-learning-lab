@@ -1,0 +1,29 @@
+:root { --theme-color: #17645c; }
+body { color: #203b38; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.sidebar { background: #f4f8f6; border-right: 0; padding-top: 18px; }
+.app-name { font-size: 1.35rem; font-weight: 700; letter-spacing: -.02em; }
+.app-name a { color: #153b35; }
+.sidebar ul li a { color: #38524d; font-size: .92rem; }
+.sidebar ul li.active > a { color: #17645c; border-right: 3px solid #17645c; }
+.sidebar > h1 { margin-bottom: 12px; }
+.search { border-bottom: 0 !important; margin: 0 12px 18px; }
+.search input { background: #fff; border-radius: 5px; padding: 9px 11px !important; }
+.markdown-section { max-width: 860px; padding: 46px 36px 90px; }
+.markdown-section h1 { font-size: clamp(2rem, 3.8vw, 3rem); line-height: 1.18; letter-spacing: -.035em; color: #153b35; margin: 0 0 26px; }
+.markdown-section h2 { color: #153b35; margin-top: 52px; font-size: 1.55rem; }
+.markdown-section h3 { color: #214b43; margin-top: 34px; }
+.markdown-section p, .markdown-section li { line-height: 1.8; font-size: 1rem; }
+.markdown-section blockquote { border-left: 4px solid #17645c; background: #f0f6f3; padding: 6px 20px; margin: 26px 0; }
+.markdown-section blockquote p { color: #28463f; }
+.markdown-section table { display: table; width: 100%; font-size: .94rem; }
+.markdown-section th { background: #eff5f2; color: #21463d; }
+.markdown-section tr:nth-child(2n) { background: #fafcfa; }
+.markdown-section code { color: #185f55; }
+.markdown-section a { color: #17645c; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.markdown-section a:hover { color: #0e4038; }
+.docsify-pagination-container { margin-top: 70px; }
+@media (max-width: 768px) {
+  .markdown-section { padding: 30px 20px 70px; }
+  .markdown-section h1 { font-size: 2rem; }
+  .markdown-section table { display: block; overflow-x: auto; }
+}
